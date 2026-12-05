@@ -8,7 +8,8 @@ public class NumberPyramid{
 
         Scanner sc = new Scanner(System.in);
 
-        String[] lsPyramids = {"Left-angled Pyramid(numbers)"};
+        String[] lsPyramids = {"Left-angled Pyramid(numbers)",
+                               "Left-angled Pyramid"};
 
         System.out.println("Please choose the type of pyramid you want.");
         for(int i = 0; i < lsPyramids.length; i++){
