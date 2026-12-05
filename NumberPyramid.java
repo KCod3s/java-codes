@@ -7,6 +7,10 @@ public class NumberPyramid{
 
         String[] lsPyramids = {"Left-angled Pyramid(numbers)"};
 
+        for(int i = 0; i < lsPyramids.length; i++){
+            System.out.println((i + 1) + lsPyramids[i]);
+        }
+        
 
 
         System.out.print("Enter length: ");
