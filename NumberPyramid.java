@@ -8,7 +8,7 @@ public class NumberPyramid{
 
         Scanner sc = new Scanner(System.in);
 
-        String[] lsPyramids = {"Left-angled Pyramid(numbers)",
+        String[] lsPyramids = {"Descending Right-aligned Number Triangle",
                                "Right-angled Triangle",
                                "Inverted Right Triangle",
                                "Left-aligned Inverted Triangle",
@@ -29,7 +29,7 @@ public class NumberPyramid{
 
         switch(typeOfPyr){
             case 1:
-                left_angleNum();
+                right_angleNum();
                 break;
             case 2:
                 right_angle();
@@ -58,7 +58,7 @@ public class NumberPyramid{
     }
 
 
-    public static void left_angleNum(){
+    public static void right_angleNum(){
         for (int i = length; i >= 1; i--) {
             for (int j = 1; j < i; j++) {
                 System.out.print("  ");
