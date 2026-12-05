@@ -13,7 +13,8 @@ public class NumberPyramid{
                                "Inverted Right Triangle",
                                "Left-aligned Inverted Triangle",
                                "Centered Pyramid",
-                               "Inverted Centered Pyramid"};
+                               "Inverted Centered Pyramid",
+                               "Diamond"};
 
         System.out.println("Please choose the type of pyramid you want.");
         for(int i = 0; i < lsPyramids.length; i++){
@@ -43,6 +44,9 @@ public class NumberPyramid{
                 break;
             case 6:
                 invCenterPyramid();
+                break;
+            case 7:
+                diamond();
                 break;                               
             default:
                 System.out.println("Invalid Input.");
@@ -107,6 +111,28 @@ public class NumberPyramid{
                        
     public static void invCenterPyramid(){
         for (int i = length; i >= 1; i--) {
+            for (int j = 1; j <= length - i; j++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= 2 * i - 1; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+                       
+    public static void diamond(){
+        for (int i = 1; i <= length; i++) {
+            for (int j = 1; j <= length - i; j++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= 2 * i - 1; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+        
+        for (int i = length - 1; i >= 1; i--) {
             for (int j = 1; j <= length - i; j++) {
                 System.out.print(" ");
             }
