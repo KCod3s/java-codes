@@ -16,7 +16,8 @@ public class NumberPyramid{
                                "Inverted Centered Pyramid",
                                "Diamond",
                                "Ascending left-aligned Number Triangle",
-                               "Repeated Number Triangle"};
+                               "Repeated Number Triangle",
+                               "Floyd's Triangle"};
 
         System.out.println("Please choose the type of pyramid you want.");
         for(int i = 0; i < lsPyramids.length; i++){
@@ -55,6 +56,9 @@ public class NumberPyramid{
                 break;
             case 9:
                 repeatNumTri();
+                break;
+            case 10:
+                floydTri();
                 break;                               
             default:
                 System.out.println("Invalid Input.");
@@ -167,5 +171,17 @@ public class NumberPyramid{
             }
             System.out.println();
         }
+    }
+                       
+    public static void floydTri(){
+        int num = 1;
+        
+        for (int i = 1; i <= length; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(num + " ");
+                num++;
+            }
+            System.out.println();
+        }                       
     }
 }
