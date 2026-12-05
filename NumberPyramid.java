@@ -25,6 +25,9 @@ public class NumberPyramid{
             case 1:
                 left_angleNum();
                 break;
+            case 2:
+                right_angle();
+                break;
             default:
                 System.out.println("Invalid Input.");
         }
@@ -44,5 +47,13 @@ public class NumberPyramid{
         }
     }
 
-    
+    public static void right_angle(){
+        for (int i = 1; i <= length; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
 }
