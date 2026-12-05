@@ -1,6 +1,9 @@
 import java.util.Scanner;
 
 public class NumberPyramid{
+
+    static int length;
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -14,9 +17,20 @@ public class NumberPyramid{
         System.out.print("Input: ");
         int typeOfPyr = sc.nextInt();
 
-        System.out.print("Enter length: ");
-        int length = sc.nextInt();
+        System.out.print("\nEnter length: ");
+        length = sc.nextInt();
 
+        switch(typeOfPyr){
+            case 1:
+                left_angleNum();
+                break;
+            default:
+                System.out.println("Invalid Input.");
+        }
+    }
+
+
+    public static void left_angleNum(){
         for (int i = length; i >= 1; i--) {
             for (int j = 1; j < i; j++) {
                 System.out.print("  ");
