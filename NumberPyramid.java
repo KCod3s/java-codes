@@ -17,7 +17,8 @@ public class NumberPyramid{
                                "Diamond",
                                "Ascending left-aligned Number Triangle",
                                "Repeated Number Triangle",
-                               "Floyd's Triangle"};
+                               "Floyd's Triangle",
+                               "Hollow Pyramid"};
 
         System.out.println("Please choose the type of pyramid you want.");
         for(int i = 0; i < lsPyramids.length; i++){
@@ -59,6 +60,9 @@ public class NumberPyramid{
                 break;
             case 10:
                 floydTri();
+                break;
+            case 11:
+                hollowPyramid();
                 break;                               
             default:
                 System.out.println("Invalid Input.");
@@ -184,4 +188,22 @@ public class NumberPyramid{
             System.out.println();
         }                       
     }
+                       
+    public static void hollowPyramid(){
+        for (int i = 1; i <= length; i++) {
+            for (int j = 1; j <= length - i; j++) {
+                System.out.print(" ");
+            }
+        
+            for (int j = 1; j <= 2 * i - 1; j++) {
+                if (i == length || j == 1 || j == 2 * i - 1) {
+                    System.out.print("*");
+                } else {
+                    System.out.print(" ");
+                }
+            }
+        
+            System.out.println();
+        }
+    }                   
 }
