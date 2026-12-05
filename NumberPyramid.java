@@ -9,7 +9,7 @@ public class NumberPyramid{
         Scanner sc = new Scanner(System.in);
 
         String[] lsPyramids = {"Left-angled Pyramid(numbers)",
-                               "Left-angled Pyramid"};
+                               "Right-angled Triangle"};
 
         System.out.println("Please choose the type of pyramid you want.");
         for(int i = 0; i < lsPyramids.length; i++){
@@ -43,4 +43,6 @@ public class NumberPyramid{
             System.out.println();
         }
     }
+
+    
 }
