@@ -9,7 +9,7 @@ public class NumberPyramid{
 
         System.out.println("Please choose the type of pyramid you want.");
         for(int i = 0; i < lsPyramids.length; i++){
-            System.out.println((i + 1) + lsPyramids[i]);
+            System.out.println((i + 1) + " " + lsPyramids[i]);
         }
         System.out.print("Input: ");
         int typeOfPyr = sc.nextInt();
