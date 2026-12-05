@@ -9,7 +9,8 @@ public class NumberPyramid{
         Scanner sc = new Scanner(System.in);
 
         String[] lsPyramids = {"Left-angled Pyramid(numbers)",
-                               "Right-angled Triangle"};
+                               "Right-angled Triangle",
+                               "Inverted Right Triangle"};
 
         System.out.println("Please choose the type of pyramid you want.");
         for(int i = 0; i < lsPyramids.length; i++){
@@ -28,6 +29,9 @@ public class NumberPyramid{
             case 2:
                 right_angle();
                 break;
+            case 3:
+                inv_rightTriangle();
+                break;               
             default:
                 System.out.println("Invalid Input.");
         }
@@ -55,5 +59,13 @@ public class NumberPyramid{
             System.out.println();
         }
     }
-
+                       
+    public static void inv_rightTriangle(){
+        for (int i = length; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }                       
+    }
 }
